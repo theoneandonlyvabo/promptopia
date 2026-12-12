@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Legacy generated Next.js types; current types live under .next/.
+    "types/**",
   ]),
 ]);
 
