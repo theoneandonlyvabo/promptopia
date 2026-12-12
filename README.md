@@ -2,6 +2,16 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+### Landing Page Assets
+
+- Background: place the supplied landscape at `public/background.jpg`. The grain overlay is defined in `app/globals.css`.
+- Typography: the official `geist` package locally serves Geist Sans and Geist Serif Regular.
+- Set `NEXT_PUBLIC_APP_URL` to the application URL. Until configured, both start buttons link to the repository README.
+- Set `NEXT_PUBLIC_DEMO_VIDEO_URL` to a direct video URL (for example `/demo.mp4` with a file in `public/`). Without it, the demo frame displays an explicit coming-soon state.
+- Restart the development server or rebuild after changing environment variables.
+
+The root `types/` directory contains legacy generated Next.js files. TypeScript and ESLint exclude those copies; current generated route validation still runs from `.next/types/`.
+
 First, run the development server:
 
 ```bash
