@@ -6,9 +6,21 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 - Background: place the supplied landscape at `public/background.jpg`. The grain overlay is defined in `app/globals.css`.
 - Typography: the official `geist` package locally serves Geist Sans and Geist Serif Regular.
-- Set `NEXT_PUBLIC_APP_URL` to the application URL. Until configured, both start buttons link to the repository README.
+- Set `NEXT_PUBLIC_APP_URL` to the application URL. Until configured, the start links point to the repository README.
 - Set `NEXT_PUBLIC_DEMO_VIDEO_URL` to a direct video URL (for example `/demo.mp4` with a file in `public/`). Without it, the demo frame displays an explicit coming-soon state.
 - Restart the development server or rebuild after changing environment variables.
+
+### Full Landing Page
+
+The page follows the reference's sequence: hero and demo, AI platform strip, four feature previews, prompt comparison, pricing, FAQ, and footer. The hero retains the landscape and grain treatment; the remaining sections use a dark theme.
+
+- `app/product-sections.tsx`: integration strip, feature content, and before/after comparison.
+- `app/feature-previews.tsx`: interactive, local-only workspace and prompt-refinement examples. These do not call an AI service or save user data.
+- `app/pricing-section.tsx`: monthly/annual pricing preview. Prices and plan allowances are design content, not active subscriptions. The trial button opens an explanatory dialog; no checkout or payment collection is implemented.
+- `app/site-header.tsx`: desktop anchor navigation and a keyboard-accessible mobile menu.
+- `app/site-footer.tsx`: expandable FAQs and footer links.
+
+The original landscape file and demo video must be supplied separately. The page deliberately does not reproduce the reference site's user counts, ratings, or security certifications.
 
 The root `types/` directory contains legacy generated Next.js files. TypeScript and ESLint exclude those copies; current generated route validation still runs from `.next/types/`.
 
